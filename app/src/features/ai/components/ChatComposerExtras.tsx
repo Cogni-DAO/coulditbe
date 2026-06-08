@@ -38,8 +38,8 @@ import {
 const AVAILABLE_GRAPHS: readonly GraphOption[] = [
   {
     graphId: "langgraph:poly-brain" satisfies GraphId,
-    name: "Poly Brain",
-    description: "Prediction market analyst with live market data",
+    name: "coulditbe Analyst",
+    description: "Prediction-market analyst for probabilities and evidence",
   },
   {
     graphId: "langgraph:brain" satisfies GraphId,
@@ -80,7 +80,7 @@ const AVAILABLE_GRAPHS: readonly GraphOption[] = [
 ];
 
 /** Default graph ID - exported for page initialization */
-export const DEFAULT_GRAPH_ID: GraphId = "langgraph:brain";
+export const DEFAULT_GRAPH_ID: GraphId = "langgraph:poly-brain";
 
 export interface ChatComposerExtrasProps {
   selectedModel: string;

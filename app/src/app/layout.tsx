@@ -34,8 +34,9 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Cogni",
-  description: "Web3 Gov + Web2 AI",
+  title: "coulditbe - market question intelligence",
+  description:
+    "A Cogni node for prediction-market research, question framing, and agent-first analysis.",
 };
 
 // See operator/app/src/app/layout.tsx for rationale — `headers()` in the
