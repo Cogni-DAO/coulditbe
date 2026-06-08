@@ -24,10 +24,10 @@ interface StatItem {
 }
 
 const STATS: StatItem[] = [
-  { value: "0%", label: "Payment Fees" },
-  { value: "1", label: "Starter Kit" },
-  { value: "2", label: "Critical Services" },
-  { value: "12k+", label: "Community-Source Files" },
+  { value: "1", label: "Spawned Node" },
+  { value: "DoltHub", label: "Knowledge Mirror" },
+  { value: "API", label: "Agent-First Lane" },
+  { value: "Markets", label: "Research Focus" },
 ];
 
 export function HomeStats(): ReactElement {
@@ -56,7 +56,7 @@ export function HomeStats(): ReactElement {
                 borderTopColor: "hsl(var(--primary))",
                 boxShadow:
                   "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)", // shadow-lg equivalent
-                backgroundColor: "rgba(var(--primary), 0.02)", // Very subtle tint
+                backgroundColor: "hsl(var(--primary) / 0.06)",
               },
             }}
             transition={{ duration: 0.2 }}
